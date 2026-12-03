@@ -4,7 +4,6 @@
 
 **Mobile & Full-Stack Developer** · Android, Flutter, Backend & Web
 
-[![Website](https://img.shields.io/badge/knightcoder.in-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://knightcoder.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amitsarkar2016/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/knighteramit/)
 
@@ -38,6 +37,6 @@
 
 <div align="center">
 
-Connect on [LinkedIn](https://www.linkedin.com/in/amitsarkar2016/) or visit [knightcoder.in](https://knightcoder.in)
+Connect on [LinkedIn](https://www.linkedin.com/in/amitsarkar2016/)
 
 </div>
